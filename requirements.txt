@@ -4,3 +4,4 @@ pdfplumber
 python-dotenv
 google-generativeai
 google-api-core
+google-generativeai>=0.7.2
