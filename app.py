@@ -25,7 +25,8 @@ DATA_DIR.mkdir(exist_ok=True)
 load_dotenv()
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
 
-MODEL_NAME = "models/gemini-1.5-flash"
+MODEL_NAME = "gemini-1.5-flash"
+
 # Columns for the dataset (must match step1 script)
 COLUMNS = [
     "row_id",
